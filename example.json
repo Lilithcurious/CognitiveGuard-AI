@@ -1,0 +1,40 @@
+{
+  "attempts": [
+    {
+      "id": "Q1",
+      "topic": "SQL",
+      "answer": "inner join",
+      "accepted": [
+        "inner join"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "Q2",
+      "topic": "SQL",
+      "answer": "where",
+      "accepted": [
+        "having"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "Q3",
+      "topic": "Estatística",
+      "answer": "mediana",
+      "accepted": [
+        "mediana"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "id": "Q4",
+      "topic": "Estatística",
+      "answer": "média",
+      "accepted": [
+        "moda"
+      ],
+      "confidence": 0.2
+    }
+  ]
+}

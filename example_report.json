@@ -1,0 +1,57 @@
+{
+  "attempts": [
+    {
+      "id": "Q1",
+      "topic": "SQL",
+      "correct": true,
+      "confidence": 0.95,
+      "brier": 0.0025,
+      "priority": "maintain"
+    },
+    {
+      "id": "Q2",
+      "topic": "SQL",
+      "correct": false,
+      "confidence": 0.9,
+      "brier": 0.81,
+      "priority": "high"
+    },
+    {
+      "id": "Q3",
+      "topic": "Estatística",
+      "correct": true,
+      "confidence": 0.35,
+      "brier": 0.4225,
+      "priority": "review"
+    },
+    {
+      "id": "Q4",
+      "topic": "Estatística",
+      "correct": false,
+      "confidence": 0.2,
+      "brier": 0.04,
+      "priority": "review"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "Estatística",
+      "accuracy": 0.5,
+      "mean_confidence": 0.275,
+      "attempts": 2
+    },
+    {
+      "topic": "SQL",
+      "accuracy": 0.5,
+      "mean_confidence": 0.925,
+      "attempts": 2
+    }
+  ],
+  "brier_score": 0.31875,
+  "review_queue": [
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "scope": "Learning feedback only, not psychological assessment."
+}
